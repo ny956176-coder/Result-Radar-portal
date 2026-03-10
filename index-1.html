@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Result - Result Radar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <div class="sidebar-header">Radar Admin</div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="student.html">Add Student</a>
+      <a href="result.html" class="active">Add Result</a>
+      <a href="search.html">Search Results</a>
+      <a href="index.html" style="margin-top: auto; color: var(--danger);">Logout</a>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <div class="page-header animate-fade">
+      <h2>Submit Academic Result</h2>
+    </div>
+
+    <div class="card animate-fade" style="animation-delay: 0.1s;">
+      <form onsubmit="addResult(event)">
+        <div class="form-group">
+          <input id="regNo" placeholder="Student Registration No" required>
+        </div>
+        <div class="form-group">
+          <input id="semester" placeholder="Semester (e.g. 1st, 2nd)" required>
+        </div>
+        <div class="form-group">
+          <input id="subject" placeholder="Subject Name" required>
+        </div>
+        <div class="form-group">
+          <input id="marks" type="number" placeholder="Marks Secured" required>
+        </div>
+        <button type="submit">Add Result</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

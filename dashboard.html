@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Result Radar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <div class="sidebar-header">Radar Admin</div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html" style="color: var(--primary-color); border-left: 4px solid var(--primary-color); background: #f8fafc;">Dashboard</a>
+      <a href="student.html">Add Student</a>
+      <a href="result.html">Add Result</a>
+      <a href="search.html">Search Results</a>
+      <a href="index.html" style="margin-top: 20px; color: var(--danger);">Logout</a>
+    </nav>
+  </aside>
+
+  <main class="main-content animate-fade">
+    <div class="page-header">
+      <h2>System Overview</h2>
+    </div>
+
+    <div class="dashboard-grid">
+      <div class="stat-box">
+        <h3>Total Registered Students</h3>
+        <p id="totalStudents">0</p>
+      </div>
+
+      <div class="stat-box">
+        <h3>Active Backlogs</h3>
+        <p id="totalBacklogs" style="color: var(--danger);">0</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

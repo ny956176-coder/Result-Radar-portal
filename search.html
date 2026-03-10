@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search - Result Radar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <div class="sidebar-header">Radar Admin</div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="student.html">Add Student</a>
+      <a href="result.html">Add Result</a>
+      <a href="search.html" style="color: var(--primary-color); border-left: 4px solid var(--primary-color); background: #f8fafc;">Search Results</a>
+      <a href="index.html" style="margin-top: 20px; color: var(--danger);">Logout</a>
+    </nav>
+  </aside>
+
+  <main class="main-content animate-fade">
+    <div class="page-header">
+      <h2>Search Student Records</h2>
+    </div>
+
+    <div class="search-container">
+      <input id="searchReg" placeholder="Enter Registration No..." onkeydown="if(event.key === 'Enter') searchStudent()">
+      <button onclick="searchStudent()">Search</button>
+    </div>
+
+    <div id="output">
+      </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
